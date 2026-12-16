@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahir Muntasir Nabil — Mechanical Engineering Undergraduate</title>
+<meta name="description" content="Mahir Muntasir Nabil — Mechanical Engineering undergraduate at CUET, founder of TECHNOLOGIA, builder of practical tools and Bengali watch-history stories.">
+<style>
+  :root{
+    --bg:#0d0d0f; --surface:#16161a; --line:#26262c;
+    --text:#f2efe9; --muted:#a8a29a; --accent:#c9a45c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{padding:28px 0;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .brand{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--text);text-decoration:none}
+  .brand span{color:var(--accent)}
+  nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:15px}
+  nav a:hover{color:var(--accent)}
+  .hero{padding:84px 0 64px;display:flex;gap:44px;align-items:center;flex-wrap:wrap}
+  .hero img{width:168px;height:168px;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
+  .hero .kicker{color:var(--accent);letter-spacing:.22em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1.12;font-weight:normal}
+  .hero p{color:var(--muted);max-width:540px;margin-top:18px;font-size:18px}
+  .btns{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 26px;border:1px solid var(--accent);color:var(--bg);background:var(--accent);text-decoration:none;font-size:15px;letter-spacing:.04em}
+  .btn.ghost{background:transparent;color:var(--accent)}
+  .btn:hover{opacity:.85}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:normal;margin-bottom:28px}
+  .about p{color:var(--muted);font-size:18px;max-width:680px}
+  .about p + p{margin-top:16px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--surface);border:1px solid var(--line);padding:26px}
+  .card .tag{color:var(--accent);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .card h3{font-size:22px;font-weight:normal;margin:10px 0}
+  .card p{color:var(--muted);font-size:16px}
+  .card a{color:var(--accent);text-decoration:none}
+  .card a:hover{text-decoration:underline}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+  .fact{border-left:2px solid var(--accent);padding-left:16px}
+  .fact .k{color:var(--muted);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+  .fact .v{font-size:18px;margin-top:4px}
+  footer{padding:44px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+  footer a{color:var(--accent);text-decoration:none}
+  @media(max-width:640px){.hero{padding:56px 0 44px}.hero img{width:128px;height:128px}nav a{margin-left:14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Mahir Muntasir <span>Nabil</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <img src="https://avatars.githubusercontent.com/u/363281037?v=4&s=400" alt="Mahir Muntasir Nabil">
+    <div>
+      <div class="kicker">Mechanical Engineering · CUET</div>
+      <h1>Mahir Muntasir Nabil</h1>
+      <p>Mechanical Engineering undergraduate at Chittagong University of Engineering &amp; Technology, founder of the watch brand TECHNOLOGIA, and a builder of small, practical tools.</p>
+      <div class="btns">
+        <a class="btn" href="https://www.linkedin.com/in/mahir-muntasir-nabil-b59215248/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/mahirnabil12-arch" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>I am a passionate and motivated Mechanical Engineering undergraduate at CUET, based in Chattogram, Bangladesh. Alongside my studies I run TECHNOLOGIA, a watch business built around honest pricing and a simple promise — smarter time, better you.</p>
+    <p>I like turning everyday problems into working systems: an attendance tracker my students actually use, a product catalog of hundreds of watches kept in order, and short Bengali films that tell the history behind famous timepieces.</p>
+  </section>
+
+  <section id="work">
+    <h2>What I Build</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="tag">Business</div>
+        <h3>TECHNOLOGIA</h3>
+        <p>My own watch brand and online store from Chattogram — a catalog of 590+ watches, cash on delivery across Bangladesh, and content that teaches before it sells.</p>
+        <p style="margin-top:12px"><a href="https://technologia.pathao.shop" target="_blank" rel="noopener">Visit the store →</a></p>
+      </div>
+      <div class="card">
+        <div class="tag">Tool</div>
+        <h3>Tuition Attendance</h3>
+        <p>A live attendance app for my tuition students, built on Google Sheets and Apps Script — twelve classes a cycle, one tap to mark, history kept month after month.</p>
+      </div>
+      <div class="card">
+        <div class="tag">Stories</div>
+        <h3>Watch History, in Bengali</h3>
+        <p>Short faceless films on the stories behind iconic watches — the Cartier Santos, the Rolex Oyster, and the Omega Speedmaster that went to the Moon.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>At a Glance</h2>
+    <div class="facts">
+      <div class="fact"><div class="k">Studying</div><div class="v">BSc, Mechanical Engineering — CUET</div></div>
+      <div class="fact"><div class="k">Based in</div><div class="v">Chattogram, Bangladesh</div></div>
+      <div class="fact"><div class="k">Founder</div><div class="v">TECHNOLOGIA</div></div>
+      <div class="fact"><div class="k">Interests</div><div class="v">Machines, watches, building tools</div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="color:var(--muted);font-size:18px">The fastest way to reach me is on
+      <a href="https://www.linkedin.com/in/mahir-muntasir-nabil-b59215248/" target="_blank" rel="noopener" style="color:var(--accent)">LinkedIn</a>
+      or by email at
+      <a href="mailto:mahirnabil12@gmail.com" style="color:var(--accent)">mahirnabil12@gmail.com</a>.
+    </p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">© 2026 Mahir Muntasir Nabil · <a href="https://mahirmuntasirnabil.me">mahirmuntasirnabil.me</a></div>
+</footer>
+</body>
+</html>
